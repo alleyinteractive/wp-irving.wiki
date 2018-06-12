@@ -18,5 +18,6 @@ Run multiple API endpoints from a single install.
 
 # WordPress Plugin Integrations
 ## Ad Layers
+## Gutenberg
 ## Sitemaps (Jetpack and MSM)
 ## WP SEO
