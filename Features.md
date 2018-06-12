@@ -9,6 +9,7 @@ Overview of Irving features supported by this plugin.
 # Multisite Support
 Run multiple API endpoints from a single install.
 # Previews
+# Redirects
 # Robots.txt
 # Social Sharing
 
