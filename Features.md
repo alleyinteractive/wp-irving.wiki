@@ -3,6 +3,7 @@ Overview of Irving features supported by this plugin.
 # Admin Bar
 # Basic Auth
 # Caching
+# Custom JS and <script> Tags
 # Error Handling
 # Header Meta
 # Load More and Pagination
