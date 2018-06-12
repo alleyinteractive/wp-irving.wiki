@@ -23,3 +23,4 @@ Run multiple API endpoints from a single install.
 ## Gutenberg
 ## Sitemaps (Jetpack and MSM)
 ## WP SEO
+## Yoast SEO
