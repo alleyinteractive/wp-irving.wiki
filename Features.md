@@ -1,0 +1,22 @@
+Overview of Irving features supported by this plugin.
+
+# Admin Bar
+# Basic Auth
+# Caching
+# Error Handling
+# Header Meta
+# Load More and Pagination
+# Multisite Support
+Run multiple API endpoints from a single install.
+# Previews
+# Robots.txt
+# Social Sharing
+
+# Third Party Integrations
+## New Relic Integration
+## Disqus Integration
+
+# WordPress Plugin Integrations
+## Ad Layers
+## Sitemaps (Jetpack and MSM)
+## WP SEO
