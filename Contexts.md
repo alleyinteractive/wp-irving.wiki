@@ -10,14 +10,16 @@ The site context indicates that every top level component should be replaced. Th
 
 By hooking into `wp_irving_components_route` with a higher priority than our individual routes, we can write a function that automatically inserts the header, footer, and any other global element. In this example, we're inserting other components above and below the results of a specific route.
 
-`
+`Testing`
+
+`<?php`
+
+<?php
 /**
  * Setup wrapper for Irving.
  *
  * @package Project
  */`
-
-`
 
 namespace Project;
 
