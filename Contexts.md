@@ -10,6 +10,8 @@ The site context indicates that every top level component should be replaced. Th
 
 By hooking into `wp_irving_components_route` with a higher priority than our individual routes, we can write a function that automatically inserts the header, footer, and any other global element. In this example, we're inserting other components above and below the results of a specific route.
 
+`test`
+
 `
 <?php
 /**
@@ -32,7 +34,7 @@ use WP_Irving\Component;
  */
 function wrapper_component_handling( $response, $query, $context ) {
 
-	// If not a 'site' context, return regular response.
+	// Ignore other contexts.
 	if ( 'site' !== $context ) {
 		return $response;
 	}
