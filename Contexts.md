@@ -13,7 +13,7 @@ By hooking into `wp_irving_components_route` with a higher priority than our ind
 `Testing`
 
 `<?php
-testing
+/**
 `
 
 <?php
