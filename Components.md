@@ -13,14 +13,16 @@ Data for the component is passed using `config`. These values will be available 
 Any elements you want to render as children to the current component can be passed into the `children` array.
 
 If we wanted to render a newsletter component in Irving, and pass it `heading` and `button_label` values into the component's props, it would look like this,
-```{
+`
+{
 	name: "newsletter",
 	config: {
 		heading: "Newsletter",
 		button_label: "Subscribe"
 	},
 	children: []
-},```
+}
+`
 
 # Examples 
 If we wanted to render for the first time, we'd want to include the header and footer using [Contexts](#Contexts).
