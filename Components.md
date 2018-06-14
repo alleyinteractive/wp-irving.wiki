@@ -25,7 +25,7 @@ If we wanted to render a newsletter component in Irving, and pass it `heading` a
 # Examples 
 If we wanted to render for the first time, we'd want to include the header and footer using [Contexts](#Contexts).
 
-```
+`
 /**
  * Post components.
  *
@@ -54,4 +54,4 @@ function homepage_components( $response, $query, $context, $path ) {
 	}
 	return $response;
 }
-add_action( 'wp_irving_components_route', __NAMESPACE__ . '\homepage_components', 10, 4 );```
+add_action( 'wp_irving_components_route', __NAMESPACE__ . '\homepage_components', 10, 4 );`
