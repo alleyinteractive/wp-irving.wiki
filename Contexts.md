@@ -12,8 +12,7 @@ By hooking into `wp_irving_components_route` with a higher priority than our ind
 
 `test`
 
-`
-<?php
+`<?php
 /**
  * Setup wrapper for Irving.
  *
@@ -51,5 +50,4 @@ function wrapper_component_handling( $response, $query, $context ) {
 		]
 	);
 }
-add_action( 'wp_irving_components_route', __NAMESPACE__ . '\wrapper_component_handling', 15, 3 );
-`
+add_action( 'wp_irving_components_route', __NAMESPACE__ . '\wrapper_component_handling', 15, 3 );`
