@@ -32,7 +32,7 @@ use WP_Irving\Component;
  */
 function wrapper_component_handling( $response, $query, $context ) {
 
-	// If not a `site` context, return regular response.
+	// If not a 'site' context, return regular response.
 	if ( 'site' !== $context ) {
 		return $response;
 	}
