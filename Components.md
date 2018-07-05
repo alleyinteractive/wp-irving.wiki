@@ -1,6 +1,6 @@
 WP Irving replicates the same format as components in React. Every API request returns an array of component objects, which describe the components, their positions, and its state. Using this information, Irving is able render any layout or configuration.
 
-# Component Shape
+## Component Shape
 Every component has three top-level keys, `name`, `config`, and `children`.
 
 ### Name - String
@@ -24,10 +24,10 @@ If we wanted to render a newsletter component in Irving, and pass it `heading` a
 }
 `
 
-# Examples 
+## Examples 
 If we wanted to render for the first time, we'd want to include the header and footer using [Contexts](#Contexts).
 
-`
+```php
 /**
  * Post components.
  *
@@ -56,4 +56,5 @@ function homepage_components( $response, $query, $context, $path ) {
 	}
 	return $response;
 }
-add_action( 'wp_irving_components_route', __NAMESPACE__ . '\homepage_components', 10, 4 );`
+add_action( 'wp_irving_components_route', __NAMESPACE__ . '\homepage_components', 10, 4 );
+```
