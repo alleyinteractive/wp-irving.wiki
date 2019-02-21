@@ -31,5 +31,5 @@ function homepage_components( $response, $query, $context, $path ) {
 	}
 	return $response;
 }
-add_action( 'wp_irving_components_route', __NAMESPACE__ . '\homepage_components', 10, 4 );
+add_filter( 'wp_irving_components_route', __NAMESPACE__ . '\homepage_components', 10, 4 );
 ```
