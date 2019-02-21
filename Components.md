@@ -29,6 +29,16 @@ If we wanted to render for the first time, we'd want to include the header and f
 
 ```php
 /**
+ * Setup wrapper for Irving.
+ *
+ * @package Irving
+ */
+
+namespace Irving;
+
+use WP_Irving\Component;
+
+/**
  * Post components.
  *
  * @param  array    $response Endpoint response.
