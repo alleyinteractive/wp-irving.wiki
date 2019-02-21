@@ -5,7 +5,17 @@ If we want to define the components for the homepage, we can use `$query` and `$
 
 In this example, we're ensuring that `$path` is `/` or empty, which means we're on the homepage.
 
-```
+```php
+/**
+ * Setup wrapper for Irving.
+ *
+ * @package Irving
+ */
+
+namespace Irving;
+
+use WP_Irving\Component;
+
 /**
  * Homepage.
  *
