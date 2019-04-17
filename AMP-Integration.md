@@ -16,4 +16,11 @@ If you wish to use a custom AMP template, create an `amp` folder within your the
 
 You will also need to make the AMP version of posts discoverable by [adding a `<link>` tag](https://amp.dev/documentation/guides-and-tutorials/optimize-and-measure/discovery?referrer=ampproject.org) in the `<head>`. If you are using WP Components, the `Head` component has an `add_link()` method you can use, e.g.
 
-`$head->add_link( 'amphtml', get_permalink( $head->get_post_id() ) . 'amp/' );`.
+```php
+$head = new \WP_Components\Head();
+$head->add_link( 'amphtml', get_permalink( $head->get_post_id() ) . 'amp/' );
+```
+
+## Validation
+
+It's important that your AMP pages pass [the validator](https://validator.ampproject.org/). There's a [Chrome extension](https://chrome.google.com/webstore/detail/amp-validator/nmoffdblmcmgeicmolmhobpoocbbmknc) to help keep this top of mind.
