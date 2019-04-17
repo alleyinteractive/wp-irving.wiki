@@ -2,7 +2,7 @@ Install the [AMP plugin](https://wordpress.org/plugins/amp) to your site and ena
 
 Within your Irving repo, follow the instructions for [Proxying Requests](https://github.com/alleyinteractive/irving/wiki/Proxying-Requests/), and proxy the AMP path:
 
-`app.use('/amp/', passthrough);`
+`app.use('*/amp/', passthrough);`
 
 We hook into `template_redirect` early (at priority 9) to determine if we're dealing with an AMP endpoint and call `amp_render()` directly if so.
 
