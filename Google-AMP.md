@@ -1,7 +1,7 @@
 ## What is Google AMP?
 > AMP is a web component framework and a website publishing technology developed by Google which has the mission to "provide a user-first format for web content"
 
-[Wikipedia|https://en.wikipedia.org/wiki/Accelerated_Mobile_Pages]
+[Wikipedia](https://en.wikipedia.org/wiki/Accelerated_Mobile_Pages)
 
 # Setup
 Install the [AMP plugin](https://wordpress.org/plugins/amp) to your site and enable it. Be sure to flush rewrites.
