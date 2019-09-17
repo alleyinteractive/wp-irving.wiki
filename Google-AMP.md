@@ -1,5 +1,6 @@
 ## What is Google AMP?
 > AMP is a web component framework and a website publishing technology developed by Google which has the mission to "provide a user-first format for web content"
+
 [Wikipedia|https://en.wikipedia.org/wiki/Accelerated_Mobile_Pages]
 
 # Setup
