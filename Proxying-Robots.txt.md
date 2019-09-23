@@ -1,6 +1,6 @@
-By default, Irving Core does not have any concept of robots.txt, however WordPress does. As such, it may make sense to proxy WordPress' robots.txt directly to Irving.
+Irving Core does not have any concept of robots.txt, but WordPress does - using a proxy in Irving we can still use the WP generated robots.txt (along with preserving any customizations done by WP).
 
-This is extremely easy when referencing how to [Proxy Requests in Irving Core](https://github.com/alleyinteractive/irving/wiki/Proxying-Requests).
+[Proxy Requests in Irving Core](https://github.com/alleyinteractive/irving/wiki/Proxying-Requests).
 
 In your Irving Core proxy list,
 ```
