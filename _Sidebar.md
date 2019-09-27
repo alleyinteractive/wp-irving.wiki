@@ -2,6 +2,8 @@ Table of Contents
 =================
 
 1. [What is Irving?](what-is-irving)
+1. Getting Started
+1. Tutorials
 1. WP-Irving
 	1. [Overview](what-is-wp-irving)
 	1. [Routing](routing)
