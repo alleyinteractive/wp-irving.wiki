@@ -1,4 +1,4 @@
-This is the companion doc to (Irving's Quick Start guide)[https://github.com/alleyinteractive/irving/wiki/Quick-Start].
+This is the companion doc to [Irving's Quick Start guide](https://github.com/alleyinteractive/irving/wiki/Quick-Start).
 
 ## Install and activate the plugin
 😃 
@@ -112,7 +112,7 @@ add_filter( 'wp_irving_components_route', __NAMESPACE__ . '\build_components_end
 ```
 
 ## Step up your game
-While you don't need to use (WP Components)[https://github.com/alleyinteractive/wp-components], you can realize a lot of efficiency gains by doing so. Instead of building the JSON output from scratch, you can use existing components for common items. For example, in the code above, we could replace our placeholder image
+While you don't need to use [WP Components](https://github.com/alleyinteractive/wp-components), you can realize a lot of efficiency gains by doing so. Instead of building the JSON output from scratch, you can use existing components for common items. For example, in the code above, we could replace our placeholder image
 ```php
 [
 	'name' => 'image',
