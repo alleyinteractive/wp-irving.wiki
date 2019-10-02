@@ -126,3 +126,14 @@ with a fully-fleshed out featured image for the post
 ```php
 ( new \WP_Components\Image() )->set_post_id( $wp_query->post->ID  )->set_config_for_size( 'full' ),
 ```
+
+Note, you'll also need to register your size (in `functions.php` or similar):
+```php
+\WP_Components\Image::register_sizes(
+	[
+		'full' => [
+			'sources' => [],
+		],
+	]
+);
+```
