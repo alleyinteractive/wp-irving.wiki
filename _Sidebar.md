@@ -13,6 +13,7 @@ Table of Contents
 	1. [Data](data-api)
 	1. [Forms](forms-api)
 1. [Gutenberg](gutenberg-in-Irving)
+1. [SEO](Search-Engine-Optimization)
 1. [Mimicking Native WordPress Features](wordpress-features)
 	1. [Previews](Previews-in-Irving)
 	1. [Proxying XML RPC](Setting-up-the-xml-rpc-connection)
