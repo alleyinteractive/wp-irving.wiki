@@ -4,7 +4,7 @@ While it might sound obvious, you should have your API endpoint open in your bro
 If you have `WP_DEBUG` enabled and this is the source of your issue, the error should be staring you in the face when you view the endpoint. Otherwise, check your `debug.log`.
 
 ## Are name, config, and children passing the right shape for all components?
-`name` is a string, `config` is an array, and `children` is an array. Verify this for all components.
+`name` is a string, `config` is a JSON object, and `children` is an array. Verify this for all components.
 
 ## Is a component "missing"?
 Something that is easy to trip on in the early stages of a project is the setting of defaults. To the `wp_irving_components_route` filter, you need to return a `$data` array that contains both a `defaults` key and a `page` key. The `defaults` should contain any components that are always on your page (think head, header, body, footer typically). If it's in your `page` but not your `defaults`, it's not going to display on the front end.
