@@ -1,0 +1,1 @@
+The components API is WP Irving's primary API.
