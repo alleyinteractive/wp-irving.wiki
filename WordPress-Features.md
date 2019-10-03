@@ -3,6 +3,7 @@ With a decoupled front end, it's true that off the bat you're losing some of the
 * [Proxying RSS Feeds](Proxying-RSS-Feeds)
 * [Proxying Robots.txt](Proxying-Robots.txt)
 * [Proxying Sitemaps](Setting-up-Sitemaps)
+
 In other cases, it's slightly more involved, but we have solutions:
 * [Previews](Previews-in-Irving)
 * [Widgets/Sidebars](Using-Widgets-and-Sidebars)
