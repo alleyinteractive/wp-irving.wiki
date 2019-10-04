@@ -2,12 +2,9 @@ Table of Contents
 =================
 
 1. [What is Irving?](what-is-irving)
-1. [Quick Start](Quick-Start)
-1. Tutorials
-1. WP-Irving
-	1. [Overview](what-is-wp-irving)
-	1. [Routing](routing)
-	1. [Debugging Tips](debugging-tips)
+1. [WP Irving](what-is-wp-irving)
+1. [Application Routing](routing)
+1. [Debugging Tips](debugging-tips)
 1. [APIs](apis)
 	1. [Components](components-api)
 	1. [Data](data-api)
