@@ -19,7 +19,7 @@ Table of Contents
 	1. [Proxying Robots.txt](Proxying-Robots.txt)
 	1. [Proxying Sitemaps](Setting-up-Sitemaps)
 	1. [Widgets](Using-Widgets-and-Sidebars)
-1. [Plugin Support](Plugin-Support)
+1. Plugin Support
 	1. [Google AMP](google-amp)
 	1. [Gravity Forms](gravity-forms)
 	1. [Safe Redirect Manager](Safe-Redirect-Manager)
