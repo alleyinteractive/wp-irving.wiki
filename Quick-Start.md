@@ -3,6 +3,10 @@ This is the companion doc to [Irving's Quick Start guide](https://github.com/all
 ## Install and activate the plugin
 😃 
 
+## Update your home URL
+Change your site's `home` option to point to your Irving application.
+`wp option update home http://localhost:3001`
+
 ## Setup some hello world routing
 The only remaining hard requirement is setting up your routing, utilizing the `wp_irving_components_route` filter. Here's an example to get you started, which renders the content if you go to a WordPress post on the Irving frontend, or a 404 message for all other URLs.
 ```php
