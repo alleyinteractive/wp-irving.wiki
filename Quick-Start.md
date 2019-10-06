@@ -8,7 +8,12 @@ Change your site's `home` option to point to your Irving application.
 `wp option update home http://localhost:3001`
 
 ## Setup some hello world routing
-The only remaining hard requirement is setting up your routing, utilizing the `wp_irving_components_route` filter. Here's an example to get you started, which renders the content if you go to a WordPress post on the Irving frontend, or a 404 message for all other URLs.
+The only remaining hard requirement is setting up your routing, utilizing the `wp_irving_components_route` filter.
+
+If you want to just quickly see something on the page, you can print the WP_Query to the frontend by adding this line in your theme:
+`add_filter( 'wp_irving_wp_query_debug', '__return_true' );`
+
+Or if you're ready to dive in and set up custom routing, here's an example to get you started. It will render the content if you go to a WordPress post on the Irving frontend, or a 404 message for all other URLs.
 ```php
 /**
  * Execute components based on routing.
