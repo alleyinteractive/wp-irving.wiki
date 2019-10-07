@@ -2,7 +2,6 @@ Table of Contents
 =================
 
 1. [What is Irving?](what-is-irving)
-1. [WP Irving](what-is-wp-irving)
 1. [Application Routing](routing)
 1. [Debugging Tips](debugging-tips)
 1. [APIs](apis)
