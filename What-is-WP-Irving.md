@@ -1,3 +1,0 @@
-WP Irving is the companion WordPress plugin to Irving. It registers the API endpoints that Irving Core expects, which you can build upon to pass your data from WordPress to the frontend.
-
-While WP Irving contains a few basic plugin integrations (and we hope to support more in the plugin in the future), overall the plugin is rather lightweight. It provides the tools you need to structure your API data appropriately for Irving, but it is up to you to build out the responses.
