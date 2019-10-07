@@ -1,0 +1,1 @@
+Redirects created using WPCOM Legacy Redirector will automatically be output in the endpoint using the `redirectTo` and `redirectStatus` in the [component API response](https://github.com/alleyinteractive/irving/wiki/Components-API#response-shape).
