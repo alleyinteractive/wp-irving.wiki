@@ -10,4 +10,4 @@ This is on the roadmap for Q4 2019. The current thinking is,
 * The token is stored on the Irving app's domain using either a cookie or local storage approach.
 * (optional) The user is redirected to the WordPress backend where a normal auth cookie is issued, and then redirected back to the Irving application.
 
-This ensures that the user is can execute authenticated requests through Irving, and also navigate to the WordPress CMS without having to login again.
+This ensures that the user can execute authenticated requests through Irving, and also navigate to the WordPress CMS without having to login again.
