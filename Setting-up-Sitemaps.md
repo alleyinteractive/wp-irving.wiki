@@ -7,4 +7,5 @@ Add this line to your proxy setup as per the Irving Core docs.
 ```
 // Proxy sitemaps
 app.use('*.xml', passthrough);
+app.use('*.xsl', passthrough);
 ```
