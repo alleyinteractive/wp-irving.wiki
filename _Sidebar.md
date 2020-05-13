@@ -5,7 +5,7 @@ Table of Contents
 1. [Irving Templates](templates)
 	1. [Template Parts](template-parts)
 	1. [Data Provider](data-provider)
-1. Components
+1. [Components](components)
 	1. [Overview](component-overview)
 	1. [Registry](component-registry)
 1. [Application Routing](routing)
