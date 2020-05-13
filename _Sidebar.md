@@ -2,7 +2,9 @@ Table of Contents
 =================
 
 1. [What is Irving?](what-is-irving)
-1. [Irving Templates](templating)
+1. [Irving Templates](templates)
+	1. [Context API](context-api)
+	1. [Data Provider](data-provider)
 1. Components
 	1. [Overview](component-overview)
 	1. [Component Registry](component-registry)
