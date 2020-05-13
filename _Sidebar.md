@@ -2,6 +2,10 @@ Table of Contents
 =================
 
 1. [What is Irving?](what-is-irving)
+1. [Irving Templates](templating)
+1. Components
+	1. [Overview](component-overview)
+	1. [Component Registry](component-registry)
 1. [Application Routing](routing)
 1. [Debugging Tips](debugging-tips)
 1. [APIs](apis)
