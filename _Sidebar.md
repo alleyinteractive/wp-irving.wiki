@@ -14,6 +14,7 @@ Table of Contents
 	1. [Components](components-api)
 	1. [Data](data-api)
 	1. [Forms](forms-api)
+	1. [Cache](cache-api)
 1. [Gutenberg](gutenberg-in-Irving)
 1. [SEO](Search-Engine-Optimization)
 1. [Mimicking Native WordPress Features](wordpress-features)
