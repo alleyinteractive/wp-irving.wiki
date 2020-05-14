@@ -4,28 +4,28 @@ WP Irving comes with its own version of templates help build your Irving site. U
 `/your-theme/templates/single.json`
 ```json
 {
-	"page": [
-		{
-			"name": "irving/body-wrapper",
-			"children": [
-				{
-					"name": "irving/heading",
-					"config": {
-						"tag": "h1"
-					},
-					"children": [
-						{ "name": "post/title" }
-						{
-							"name": "post/content",
-							"config": {
-								"themeName": "body"
-							}
-						}
-					]
-				}
-			]
-		}
-	]
+  "page": [
+    {
+      "name": "irving/body-wrapper",
+      "children": [
+        {
+          "name": "irving/heading",
+          "config": {
+            "tag": "h1"
+          },
+          "children": [
+            { "name": "post/title" }
+            {
+              "name": "post/content",
+              "config": {
+                "themeName": "body"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ```
 
