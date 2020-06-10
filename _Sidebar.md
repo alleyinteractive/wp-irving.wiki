@@ -4,8 +4,6 @@ Table of Contents
 1. [What is Irving?](what-is-irving)
 1. [Irving Templates](templates)
 1. [Components](components)
-	1. [Overview](component-overview)
-	1. [Registry](component-registry)
 	1. [Available Components](Available-Components)
 1. [Application Routing](routing)
 1. [Debugging Tips](debugging-tips)
