@@ -123,3 +123,6 @@ This file will be autoloaded by WP Irving. It's primary purpose is to register t
 
 ## Component Class
 WP Irving offers a component class which is used by the parser to validate components. Every JSON component gets parsed into an instance of this class.
+
+### Component Config Schema
+(Needs example)
