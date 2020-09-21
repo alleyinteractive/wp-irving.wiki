@@ -1,3 +1,9 @@
+Please refer to http://storybook.irvingjs.com/ for all documentation.
+
+This wiki is in the process of be deprecated.
+
+--------------------
+
 # What is WP Irving?
 WP Irving is the companion WordPress plugin to [Irving](https://github.com/alleyinteractive/irving/wiki). Included are various APIs, plugin integrations, and other customizations/helpers to streamline Irving development when using WordPress as the CMS. It registers the API endpoints that Irving Core expects, which you can build upon to pass your data from WordPress to the frontend.
 
