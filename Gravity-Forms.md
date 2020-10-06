@@ -1,1 +1,0 @@
-Support consideration coming soon. See Irving Core's [docs on forms](https://github.com/alleyinteractive/irving/wiki/Forms) as a temporary solution.
