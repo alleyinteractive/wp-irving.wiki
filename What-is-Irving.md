@@ -1,1 +1,0 @@
-Irving Core is a ReactJS based, isomorphically rendered, headless CMS frontend application. To dive deeper into Irving, visit [its wiki](https://github.com/alleyinteractive/irving/wiki).
